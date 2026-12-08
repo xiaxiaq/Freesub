@@ -15,23 +15,19 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 02 - xia
   type: vless
-  server: 45.145.56.45
+  server: 193.32.179.220
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 - name: 🇸🇨 SC 03 - xia
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 04 - xia
   type: vless
   server: 154.218.15.250
   port: 2083
@@ -45,7 +41,7 @@ proxies:
     path: /
     headers:
       Host: proxy-1cu.pages.dev
-- name: 🇸🇨 SC 05 - xia
+- name: 🇸🇨 SC 04 - xia
   type: vless
   server: 154.211.8.227
   port: 2087
@@ -59,39 +55,48 @@ proxies:
     path: /
     headers:
       Host: proxy-34l.pages.dev
+- name: 🇸🇨 SC 05 - xia
+  type: vless
+  server: 5.175.236.53
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 - name: 🇸🇨 SC 06 - xia
   type: vless
-  server: 196.242.3.9
+  server: 46.249.103.176
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 - name: 🇸🇨 SC 07 - xia
   type: vless
-  server: 196.196.148.85
+  server: 158.179.206.143
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 SC 08 - xia
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -104,7 +109,6 @@ proxy-groups:
   - 🇸🇨 SC 05 - xia
   - 🇸🇨 SC 06 - xia
   - 🇸🇨 SC 07 - xia
-  - 🇸🇨 SC 08 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -117,6 +121,5 @@ proxy-groups:
   - 🇸🇨 SC 05 - xia
   - 🇸🇨 SC 06 - xia
   - 🇸🇨 SC 07 - xia
-  - 🇸🇨 SC 08 - xia
 rules:
 - MATCH,PROXIES

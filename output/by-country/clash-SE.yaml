@@ -6,16 +6,18 @@ log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - xia
   type: vless
-  server: 196.196.148.227
+  server: 5.175.236.36
   port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 - name: 🇸🇪 SE 02 - xia
   type: vmess
   server: 62.93.166.184
@@ -26,21 +28,36 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇸🇪 SE 03 - xia
   type: vless
-  server: 5.178.109.174
-  port: 14430
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  server: 177.3.209.36
+  port: 443
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: se3.mmgse.dynv6.net
   network: ws
   ws-opts:
-    path: /vless
+    path: /ws-direct-se3
     headers:
-      Host: 5.178.109.174
+      Host: se3.mmgse.dynv6.net
 - name: 🇸🇪 SE 04 - xia
+  type: vless
+  server: 138.124.25.223
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 05 - xia
   type: vless
   server: 196.196.148.227
   port: 443
@@ -52,25 +69,154 @@ proxies:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
-- name: 🇸🇪 SE 05 - xia
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇸🇪 SE 06 - xia
+  type: vless
+  server: 31.56.206.215
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 06 - xia
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 07 - xia
+  type: vless
+  server: 185.230.190.148
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 08 - xia
+  type: vless
+  server: 45.131.185.203
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 09 - xia
+  type: vless
+  server: 16.170.253.163
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 10 - xia
+  type: vless
+  server: 196.196.5.28
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 11 - xia
+  type: vless
+  server: 185.9.26.11
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 12 - xia
+  type: vless
+  server: 37.252.9.236
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 13 - xia
+  type: vless
+  server: 193.168.197.68
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 14 - xia
   type: ss
   server: 138.199.55.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 07 - xia
+- name: 🇸🇪 SE 15 - xia
+  type: vless
+  server: 196.196.5.26
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 16 - xia
+  type: vless
+  server: 37.203.209.42
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 17 - xia
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -80,7 +226,219 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 18 - xia
+  type: vless
+  server: 193.68.89.220
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 19 - xia
+  type: vless
+  server: 138.124.244.176
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 20 - xia
+  type: vless
+  server: 141.0.184.108
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 21 - xia
+  type: vless
+  server: 51.20.202.203
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 22 - xia
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 23 - xia
+  type: vless
+  server: 46.8.236.208
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 24 - xia
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇸🇪 SE 25 - xia
+  type: vless
+  server: 41.216.182.98
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 26 - xia
+  type: vless
+  server: 46.8.237.3
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 27 - xia
+  type: vless
+  server: 89.22.224.146
+  port: 43788
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇸🇪 SE 28 - xia
+  type: vless
+  server: 151.243.145.139
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 29 - xia
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 30 - xia
+  type: vless
+  server: 45.9.18.119
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 31 - xia
+  type: vless
+  server: 31.57.106.35
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 32 - xia
+  type: vless
+  server: 172.232.149.77
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 33 - xia
+  type: vless
+  server: 37.203.209.26
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,6 +451,32 @@ proxy-groups:
   - 🇸🇪 SE 05 - xia
   - 🇸🇪 SE 06 - xia
   - 🇸🇪 SE 07 - xia
+  - 🇸🇪 SE 08 - xia
+  - 🇸🇪 SE 09 - xia
+  - 🇸🇪 SE 10 - xia
+  - 🇸🇪 SE 11 - xia
+  - 🇸🇪 SE 12 - xia
+  - 🇸🇪 SE 13 - xia
+  - 🇸🇪 SE 14 - xia
+  - 🇸🇪 SE 15 - xia
+  - 🇸🇪 SE 16 - xia
+  - 🇸🇪 SE 17 - xia
+  - 🇸🇪 SE 18 - xia
+  - 🇸🇪 SE 19 - xia
+  - 🇸🇪 SE 20 - xia
+  - 🇸🇪 SE 21 - xia
+  - 🇸🇪 SE 22 - xia
+  - 🇸🇪 SE 23 - xia
+  - 🇸🇪 SE 24 - xia
+  - 🇸🇪 SE 25 - xia
+  - 🇸🇪 SE 26 - xia
+  - 🇸🇪 SE 27 - xia
+  - 🇸🇪 SE 28 - xia
+  - 🇸🇪 SE 29 - xia
+  - 🇸🇪 SE 30 - xia
+  - 🇸🇪 SE 31 - xia
+  - 🇸🇪 SE 32 - xia
+  - 🇸🇪 SE 33 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -105,5 +489,31 @@ proxy-groups:
   - 🇸🇪 SE 05 - xia
   - 🇸🇪 SE 06 - xia
   - 🇸🇪 SE 07 - xia
+  - 🇸🇪 SE 08 - xia
+  - 🇸🇪 SE 09 - xia
+  - 🇸🇪 SE 10 - xia
+  - 🇸🇪 SE 11 - xia
+  - 🇸🇪 SE 12 - xia
+  - 🇸🇪 SE 13 - xia
+  - 🇸🇪 SE 14 - xia
+  - 🇸🇪 SE 15 - xia
+  - 🇸🇪 SE 16 - xia
+  - 🇸🇪 SE 17 - xia
+  - 🇸🇪 SE 18 - xia
+  - 🇸🇪 SE 19 - xia
+  - 🇸🇪 SE 20 - xia
+  - 🇸🇪 SE 21 - xia
+  - 🇸🇪 SE 22 - xia
+  - 🇸🇪 SE 23 - xia
+  - 🇸🇪 SE 24 - xia
+  - 🇸🇪 SE 25 - xia
+  - 🇸🇪 SE 26 - xia
+  - 🇸🇪 SE 27 - xia
+  - 🇸🇪 SE 28 - xia
+  - 🇸🇪 SE 29 - xia
+  - 🇸🇪 SE 30 - xia
+  - 🇸🇪 SE 31 - xia
+  - 🇸🇪 SE 32 - xia
+  - 🇸🇪 SE 33 - xia
 rules:
 - MATCH,PROXIES
