@@ -6,6 +6,105 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xia
   type: vless
+  server: 104.16.10.72
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 02 - xia
+  type: vmess
+  server: 172.67.167.78
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 03 - xia
+  type: vless
+  server: 104.26.14.111
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 04 - xia
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 05 - xia
+  type: vless
+  server: 104.24.9.103
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 06 - xia
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🌐 其他地区 (Other) 07 - xia
+  type: vless
+  server: 104.16.10.56
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 08 - xia
+  type: vless
   server: 172.67.74.177
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
@@ -18,7 +117,21 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 02 - xia
+- name: 🌐 其他地区 (Other) 09 - xia
+  type: vless
+  server: 104.17.145.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 10 - xia
   type: vless
   server: oracle.585456.xyz
   port: 443
@@ -39,6 +152,14 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - xia
   - 🌐 其他地区 (Other) 02 - xia
+  - 🌐 其他地区 (Other) 03 - xia
+  - 🌐 其他地区 (Other) 04 - xia
+  - 🌐 其他地区 (Other) 05 - xia
+  - 🌐 其他地区 (Other) 06 - xia
+  - 🌐 其他地区 (Other) 07 - xia
+  - 🌐 其他地区 (Other) 08 - xia
+  - 🌐 其他地区 (Other) 09 - xia
+  - 🌐 其他地区 (Other) 10 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +167,13 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - xia
   - 🌐 其他地区 (Other) 02 - xia
+  - 🌐 其他地区 (Other) 03 - xia
+  - 🌐 其他地区 (Other) 04 - xia
+  - 🌐 其他地区 (Other) 05 - xia
+  - 🌐 其他地区 (Other) 06 - xia
+  - 🌐 其他地区 (Other) 07 - xia
+  - 🌐 其他地区 (Other) 08 - xia
+  - 🌐 其他地区 (Other) 09 - xia
+  - 🌐 其他地区 (Other) 10 - xia
 rules:
 - MATCH,PROXIES
