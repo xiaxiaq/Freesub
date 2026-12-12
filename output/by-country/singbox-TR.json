@@ -6,16 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 LV 01 - xia",
-        "🇱🇻 LV 02 - xia"
+        "🇹🇷 土耳其 (Turkey) 01 - xia",
+        "🇹🇷 土耳其 (Turkey) 02 - xia",
+        "🇹🇷 土耳其 (Turkey) 03 - xia"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 LV 01 - xia",
-        "🇱🇻 LV 02 - xia"
+        "🇹🇷 土耳其 (Turkey) 01 - xia",
+        "🇹🇷 土耳其 (Turkey) 02 - xia",
+        "🇹🇷 土耳其 (Turkey) 03 - xia"
       ],
       "url": "https://www.google.com/generate_204"
     },
