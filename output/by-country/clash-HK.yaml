@@ -5,6 +5,43 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - xia
+  type: ss
+  server: 47.242.116.137
+  port: 10612
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - xia
+  type: vless
+  server: 43.174.247.25
+  port: 443
+  uuid: bf9cb7b9-48d8-480a-b391-17b324565b53
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.wjzhx.com
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - xia
+  type: vless
+  server: 64.118.134.42
+  port: 443
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
+  servername: hk01.nube.mirrorspeed.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - xia
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ekb.eg
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - xia
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -19,7 +56,7 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - xia
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - xia
   type: vless
   server: 91.199.84.134
   port: 443
@@ -28,13 +65,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: speedtest.net
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - xia
-  type: ss
-  server: 47.242.116.137
-  port: 10612
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,6 +73,9 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 - xia
   - 🇭🇰 中国香港 (Hong Kong) 02 - xia
   - 🇭🇰 中国香港 (Hong Kong) 03 - xia
+  - 🇭🇰 中国香港 (Hong Kong) 04 - xia
+  - 🇭🇰 中国香港 (Hong Kong) 05 - xia
+  - 🇭🇰 中国香港 (Hong Kong) 06 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -51,5 +84,8 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 - xia
   - 🇭🇰 中国香港 (Hong Kong) 02 - xia
   - 🇭🇰 中国香港 (Hong Kong) 03 - xia
+  - 🇭🇰 中国香港 (Hong Kong) 04 - xia
+  - 🇭🇰 中国香港 (Hong Kong) 05 - xia
+  - 🇭🇰 中国香港 (Hong Kong) 06 - xia
 rules:
 - MATCH,PROXIES
