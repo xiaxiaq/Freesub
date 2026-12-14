@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - xia
   type: vmess
-  server: leviko-at5939.shopingggg.ir
+  server: 154.47.19.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -27,8 +27,15 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 03 - xia
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 04 - xia
   type: vmess
-  server: leviko-at5939.shopingggg.ir
+  server: 154.47.19.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,14 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 04 - xia
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: ''
 - name: 🇦🇹 AT 05 - xia
   type: vmess
   server: 154.47.19.225
@@ -56,26 +56,34 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 06 - xia
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 07 - xia
-  type: ss
-  server: leviko-at8730.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 08 - xia
   type: ss
   server: 82.110.60.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇹 AT 08 - xia
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 09 - xia
   type: vmess
   server: 154.47.19.225
@@ -89,7 +97,7 @@ proxies:
   servername: ''
 - name: 🇦🇹 AT 10 - xia
   type: vmess
-  server: leviko-at5939.shopingggg.ir
+  server: 154.47.19.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -97,7 +105,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 11 - xia
   type: vmess
   server: 154.47.19.225
@@ -108,7 +116,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 12 - xia
   type: vmess
   server: 154.47.19.225
@@ -120,90 +128,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇦🇹 AT 13 - xia
-  type: vmess
-  server: leviko-at5452.shopingggg.ir
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 14 - xia
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇦🇹 AT 15 - xia
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 16 - xia
-  type: vmess
-  server: leviko-at5939.shopingggg.ir
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 17 - xia
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 18 - xia
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 19 - xia
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 20 - xia
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -221,14 +145,6 @@ proxy-groups:
   - 🇦🇹 AT 10 - xia
   - 🇦🇹 AT 11 - xia
   - 🇦🇹 AT 12 - xia
-  - 🇦🇹 AT 13 - xia
-  - 🇦🇹 AT 14 - xia
-  - 🇦🇹 AT 15 - xia
-  - 🇦🇹 AT 16 - xia
-  - 🇦🇹 AT 17 - xia
-  - 🇦🇹 AT 18 - xia
-  - 🇦🇹 AT 19 - xia
-  - 🇦🇹 AT 20 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -246,13 +162,5 @@ proxy-groups:
   - 🇦🇹 AT 10 - xia
   - 🇦🇹 AT 11 - xia
   - 🇦🇹 AT 12 - xia
-  - 🇦🇹 AT 13 - xia
-  - 🇦🇹 AT 14 - xia
-  - 🇦🇹 AT 15 - xia
-  - 🇦🇹 AT 16 - xia
-  - 🇦🇹 AT 17 - xia
-  - 🇦🇹 AT 18 - xia
-  - 🇦🇹 AT 19 - xia
-  - 🇦🇹 AT 20 - xia
 rules:
 - MATCH,PROXIES
