@@ -16,12 +16,16 @@ proxies:
   skip-cert-verify: true
   servername: 161.123.241.15
 - name: 🇿🇦 ZA 02 - xia
-  type: ss
+  type: vmess
   server: 161.123.241.15
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇿🇦 ZA 03 - xia
   type: ss
   server: 161.123.241.15
@@ -37,17 +41,6 @@ proxies:
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   udp: true
 - name: 🇿🇦 ZA 05 - xia
-  type: vmess
-  server: 161.123.241.15
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 161.123.241.15
-- name: 🇿🇦 ZA 06 - xia
   type: ss
   server: 102.37.156.224
   port: 443
@@ -64,7 +57,6 @@ proxy-groups:
   - 🇿🇦 ZA 03 - xia
   - 🇿🇦 ZA 04 - xia
   - 🇿🇦 ZA 05 - xia
-  - 🇿🇦 ZA 06 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,6 +67,5 @@ proxy-groups:
   - 🇿🇦 ZA 03 - xia
   - 🇿🇦 ZA 04 - xia
   - 🇿🇦 ZA 05 - xia
-  - 🇿🇦 ZA 06 - xia
 rules:
 - MATCH,PROXIES
