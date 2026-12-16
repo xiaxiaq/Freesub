@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - xia
   type: vmess
-  server: 82.152.192.161
-  port: 1270
+  server: 82.152.192.21
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 02 - xia
   type: vmess
-  server: 195.86.42.144
-  port: 1270
+  server: 82.152.192.183
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,8 +28,8 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 03 - xia
   type: vmess
-  server: 82.152.192.110
-  port: 1270
+  server: 82.152.192.21
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,19 +39,19 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 04 - xia
   type: vmess
-  server: 188.191.111.8
-  port: 1270
+  server: 82.152.192.64
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.152.192.64
 - name: 🇧🇪 BE 05 - xia
   type: vmess
-  server: 82.152.192.183
-  port: 11371
+  server: 195.86.42.144
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -76,8 +76,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.64
+  servername: ''
 - name: 🇧🇪 BE 08 - xia
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.110
+- name: 🇧🇪 BE 09 - xia
   type: vmess
   server: 195.86.42.144
   port: 1270
@@ -88,20 +99,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 09 - xia
-  type: vmess
-  server: 82.152.192.64
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇪 BE 10 - xia
   type: vmess
-  server: 188.191.111.8
+  server: 82.152.192.118
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -112,7 +112,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 11 - xia
   type: vmess
-  server: 195.86.42.144
+  server: 82.152.192.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -123,7 +123,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 12 - xia
   type: vmess
-  server: 188.191.111.8
+  server: 82.152.192.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -134,7 +134,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 13 - xia
   type: vmess
-  server: 82.152.192.64
+  server: 82.152.192.183
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -142,11 +142,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 82.152.192.183
 - name: 🇧🇪 BE 14 - xia
   type: vmess
-  server: 82.152.192.233
-  port: 1270
+  server: 82.152.192.183
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -167,7 +167,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 16 - xia
   type: vmess
-  server: 82.152.192.21
+  server: 82.152.192.64
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -178,7 +178,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 17 - xia
   type: vmess
-  server: 82.152.192.38
+  server: 195.86.42.144
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -189,8 +189,8 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 18 - xia
   type: vmess
-  server: 82.152.192.118
-  port: 1270
+  server: 82.152.192.183
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -200,8 +200,8 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 19 - xia
   type: vmess
-  server: 82.152.192.64
-  port: 11371
+  server: 188.191.111.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -211,7 +211,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 20 - xia
   type: vmess
-  server: 82.152.192.233
+  server: 82.152.192.110
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -222,8 +222,8 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 21 - xia
   type: vmess
-  server: 82.152.192.21
-  port: 11371
+  server: 82.152.192.118
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -233,7 +233,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 22 - xia
   type: vmess
-  server: 82.152.192.118
+  server: 82.152.192.161
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -241,30 +241,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.152.192.161
 - name: 🇧🇪 BE 23 - xia
-  type: vmess
-  server: 82.152.192.118
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.118
-- name: 🇧🇪 BE 24 - xia
-  type: vmess
-  server: 82.152.192.118
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 25 - xia
   type: vmess
   server: 82.152.192.21
   port: 11371
@@ -274,10 +252,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 82.152.192.21
+- name: 🇧🇪 BE 24 - xia
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 25 - xia
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 - name: 🇧🇪 BE 26 - xia
   type: vmess
-  server: 195.86.42.144
+  server: 188.191.111.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -288,7 +288,29 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 27 - xia
   type: vmess
-  server: 82.152.192.38
+  server: 82.152.192.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.233
+- name: 🇧🇪 BE 28 - xia
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 29 - xia
+  type: vmess
+  server: 82.152.192.161
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -297,10 +319,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 28 - xia
+- name: 🇧🇪 BE 30 - xia
   type: vmess
-  server: 82.152.192.64
-  port: 11371
+  server: 188.191.111.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -341,6 +363,8 @@ proxy-groups:
   - 🇧🇪 BE 26 - xia
   - 🇧🇪 BE 27 - xia
   - 🇧🇪 BE 28 - xia
+  - 🇧🇪 BE 29 - xia
+  - 🇧🇪 BE 30 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -374,5 +398,7 @@ proxy-groups:
   - 🇧🇪 BE 26 - xia
   - 🇧🇪 BE 27 - xia
   - 🇧🇪 BE 28 - xia
+  - 🇧🇪 BE 29 - xia
+  - 🇧🇪 BE 30 - xia
 rules:
 - MATCH,PROXIES

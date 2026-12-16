@@ -17,17 +17,6 @@ proxies:
   servername: 82.40.51.17
 - name: 🇳🇴 NO 02 - xia
   type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.40.51.15
-- name: 🇳🇴 NO 03 - xia
-  type: vmess
   server: 82.40.51.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.40.51.17
-- name: 🇳🇴 NO 04 - xia
+- name: 🇳🇴 NO 03 - xia
   type: vmess
   server: 82.40.51.15
   port: 11371
@@ -48,6 +37,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇴 NO 04 - xia
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 05 - xia
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +68,7 @@ proxy-groups:
   - 🇳🇴 NO 02 - xia
   - 🇳🇴 NO 03 - xia
   - 🇳🇴 NO 04 - xia
+  - 🇳🇴 NO 05 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +78,6 @@ proxy-groups:
   - 🇳🇴 NO 02 - xia
   - 🇳🇴 NO 03 - xia
   - 🇳🇴 NO 04 - xia
+  - 🇳🇴 NO 05 - xia
 rules:
 - MATCH,PROXIES
