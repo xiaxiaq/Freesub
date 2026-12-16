@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - xia",
+        "🇳🇵 NP 02 - xia",
+        "🇳🇵 NP 03 - xia",
+        "🇳🇵 NP 04 - xia",
+        "🇳🇵 NP 05 - xia",
+        "🇳🇵 NP 06 - xia"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - xia",
+        "🇳🇵 NP 02 - xia",
+        "🇳🇵 NP 03 - xia",
+        "🇳🇵 NP 04 - xia",
+        "🇳🇵 NP 05 - xia",
+        "🇳🇵 NP 06 - xia"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

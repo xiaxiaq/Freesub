@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇪 BE 01 - xia",
+        "🇧🇪 BE 02 - xia",
+        "🇧🇪 BE 03 - xia",
+        "🇧🇪 BE 04 - xia",
+        "🇧🇪 BE 05 - xia",
+        "🇧🇪 BE 06 - xia",
+        "🇧🇪 BE 07 - xia",
+        "🇧🇪 BE 08 - xia",
+        "🇧🇪 BE 09 - xia",
+        "🇧🇪 BE 10 - xia"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇪 BE 01 - xia",
+        "🇧🇪 BE 02 - xia",
+        "🇧🇪 BE 03 - xia",
+        "🇧🇪 BE 04 - xia",
+        "🇧🇪 BE 05 - xia",
+        "🇧🇪 BE 06 - xia",
+        "🇧🇪 BE 07 - xia",
+        "🇧🇪 BE 08 - xia",
+        "🇧🇪 BE 09 - xia",
+        "🇧🇪 BE 10 - xia"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

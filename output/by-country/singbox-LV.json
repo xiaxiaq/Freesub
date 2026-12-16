@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇱🇻 LV 01 - xia",
+        "🇱🇻 LV 02 - xia",
+        "🇱🇻 LV 03 - xia",
+        "🇱🇻 LV 04 - xia",
+        "🇱🇻 LV 05 - xia",
+        "🇱🇻 LV 06 - xia",
+        "🇱🇻 LV 07 - xia",
+        "🇱🇻 LV 08 - xia",
+        "🇱🇻 LV 09 - xia"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇱🇻 LV 01 - xia",
+        "🇱🇻 LV 02 - xia",
+        "🇱🇻 LV 03 - xia",
+        "🇱🇻 LV 04 - xia",
+        "🇱🇻 LV 05 - xia",
+        "🇱🇻 LV 06 - xia",
+        "🇱🇻 LV 07 - xia",
+        "🇱🇻 LV 08 - xia",
+        "🇱🇻 LV 09 - xia"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
