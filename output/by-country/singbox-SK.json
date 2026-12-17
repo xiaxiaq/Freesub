@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇰 SK 01 - xia"
+        "🇸🇰 SK 01 - xia",
+        "🇸🇰 SK 02 - xia",
+        "🇸🇰 SK 03 - xia"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇰 SK 01 - xia"
+        "🇸🇰 SK 01 - xia",
+        "🇸🇰 SK 02 - xia",
+        "🇸🇰 SK 03 - xia"
       ],
       "url": "https://www.google.com/generate_204"
     },
