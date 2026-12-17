@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - xia"
+        "🇧🇩 BD 01 - xia",
+        "🇧🇩 BD 02 - xia",
+        "🇧🇩 BD 03 - xia",
+        "🇧🇩 BD 04 - xia",
+        "🇧🇩 BD 05 - xia",
+        "🇧🇩 BD 06 - xia",
+        "🇧🇩 BD 07 - xia",
+        "🇧🇩 BD 08 - xia",
+        "🇧🇩 BD 09 - xia"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - xia"
+        "🇧🇩 BD 01 - xia",
+        "🇧🇩 BD 02 - xia",
+        "🇧🇩 BD 03 - xia",
+        "🇧🇩 BD 04 - xia",
+        "🇧🇩 BD 05 - xia",
+        "🇧🇩 BD 06 - xia",
+        "🇧🇩 BD 07 - xia",
+        "🇧🇩 BD 08 - xia",
+        "🇧🇩 BD 09 - xia"
       ],
       "url": "https://www.google.com/generate_204"
     },
