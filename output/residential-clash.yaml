@@ -15,7 +15,7 @@ proxies:
   reality-opts:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇺🇸 美国 (United States) 02 (家宽) - xia
   type: vless
   server: 2.27.243.120
@@ -25,25 +25,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - xia
-  type: ss
-  server: 115.161.136.145
-  port: 10099
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 04 (家宽) - xia
-  type: vless
-  server: 35.212.159.236
-  port: 59098
-  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
-  servername: www.tesla.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,8 +32,6 @@ proxy-groups:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xia
   - 🇺🇸 美国 (United States) 02 (家宽) - xia
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - xia
-  - 🇯🇵 日本 (Japan) 04 (家宽) - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -60,7 +39,5 @@ proxy-groups:
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xia
   - 🇺🇸 美国 (United States) 02 (家宽) - xia
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - xia
-  - 🇯🇵 日本 (Japan) 04 (家宽) - xia
 rules:
 - MATCH,PROXIES

@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - xia"
+        "🇱🇹 LT 01 - xia",
+        "🇱🇹 LT 02 - xia",
+        "🇱🇹 LT 03 - xia",
+        "🇱🇹 LT 04 - xia"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - xia"
+        "🇱🇹 LT 01 - xia",
+        "🇱🇹 LT 02 - xia",
+        "🇱🇹 LT 03 - xia",
+        "🇱🇹 LT 04 - xia"
       ],
       "url": "https://www.google.com/generate_204"
     },
