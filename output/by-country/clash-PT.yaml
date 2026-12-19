@@ -32,19 +32,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇵🇹 PT 04 - xia
-  type: vmess
-  server: 185.222.203.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: None
-- name: 🇵🇹 PT 05 - xia
+- name: 🇵🇹 PT 04 - xia
   type: ss
   server: 185.231.233.146
   port: 19999
@@ -60,7 +49,6 @@ proxy-groups:
   - 🇵🇹 PT 02 - xia
   - 🇵🇹 PT 03 - xia
   - 🇵🇹 PT 04 - xia
-  - 🇵🇹 PT 05 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -70,6 +58,5 @@ proxy-groups:
   - 🇵🇹 PT 02 - xia
   - 🇵🇹 PT 03 - xia
   - 🇵🇹 PT 04 - xia
-  - 🇵🇹 PT 05 - xia
 rules:
 - MATCH,PROXIES
