@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - xia"
+        "🇦🇱 AL 01 - xia",
+        "🇦🇱 AL 02 - xia",
+        "🇦🇱 AL 03 - xia",
+        "🇦🇱 AL 04 - xia",
+        "🇦🇱 AL 05 - xia"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - xia"
+        "🇦🇱 AL 01 - xia",
+        "🇦🇱 AL 02 - xia",
+        "🇦🇱 AL 03 - xia",
+        "🇦🇱 AL 04 - xia",
+        "🇦🇱 AL 05 - xia"
       ],
       "url": "https://www.google.com/generate_204"
     },
