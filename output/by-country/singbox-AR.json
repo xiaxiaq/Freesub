@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇷 AR 01 - xia"
+        "🇦🇷 AR 01 - xia",
+        "🇦🇷 AR 02 - xia"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇷 AR 01 - xia"
+        "🇦🇷 AR 01 - xia",
+        "🇦🇷 AR 02 - xia"
       ],
       "url": "https://www.google.com/generate_204"
     },
