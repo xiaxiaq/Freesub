@@ -5,23 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - xia
+  type: ss
+  server: 93.177.115.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 02 - xia
   type: vmess
-  server: 93.177.115.33
-  port: 11371
+  server: 151.247.78.71
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇪🇸 西班牙 (Spain) 02 - xia
-  type: ss
-  server: 80.174.120.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: None
 - name: 🇪🇸 西班牙 (Spain) 03 - xia
   type: ss
   server: 93.177.115.9
@@ -30,40 +30,26 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 04 - xia
+  type: vmess
+  server: 93.177.115.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 93.177.115.51
+- name: 🇪🇸 西班牙 (Spain) 05 - xia
   type: ss
   server: 108.181.121.170
   port: 443
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 05 - xia
-  type: vless
-  server: 212.189.119.151
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ohe34b.qevdul.ir
 - name: 🇪🇸 西班牙 (Spain) 06 - xia
-  type: ss
-  server: 151.247.78.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 07 - xia
-  type: vless
-  server: 212.189.119.153
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ohe34b.qevdul.ir
-- name: 🇪🇸 西班牙 (Spain) 08 - xia
   type: vmess
-  server: 151.247.78.78
+  server: 151.247.78.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,25 +58,45 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇪🇸 西班牙 (Spain) 09 - xia
+- name: 🇪🇸 西班牙 (Spain) 07 - xia
+  type: vmess
+  server: 93.177.115.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 93.177.115.51
+- name: 🇪🇸 西班牙 (Spain) 08 - xia
   type: ss
   server: 93.177.115.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇪🇸 西班牙 (Spain) 09 - xia
+  type: ss
+  server: 93.177.115.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇪🇸 西班牙 (Spain) 10 - xia
-  type: vless
-  server: 78.232.6.168
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
+  type: vmess
+  server: 80.174.120.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ohe34b.qevdul.ir
+  servername: None
 - name: 🇪🇸 西班牙 (Spain) 11 - xia
   type: ss
-  server: 93.177.115.72
+  server: 93.177.115.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -108,23 +114,12 @@ proxies:
   servername: ''
 - name: 🇪🇸 西班牙 (Spain) 13 - xia
   type: ss
-  server: 93.177.115.81
+  server: 80.174.120.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 14 - xia
-  type: vmess
-  server: 151.247.78.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇪🇸 西班牙 (Spain) 15 - xia
   type: vmess
   server: 93.177.115.42
   port: 11371
@@ -135,15 +130,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇪🇸 西班牙 (Spain) 15 - xia
+  type: ss
+  server: 151.247.78.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇪🇸 西班牙 (Spain) 16 - xia
-  type: vless
-  server: 78.232.4.205
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
+  type: vmess
+  server: 151.247.78.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ohe34b.qevdul.ir
+  servername: ''
 - name: 🇪🇸 西班牙 (Spain) 17 - xia
   type: ss
   server: 93.177.115.45
@@ -152,6 +156,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 18 - xia
+  type: ss
+  server: 93.177.115.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 19 - xia
   type: vmess
   server: 93.177.115.33
   port: 11371
@@ -161,10 +172,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 93.177.115.33
-- name: 🇪🇸 西班牙 (Spain) 19 - xia
+  servername: ''
+- name: 🇪🇸 西班牙 (Spain) 20 - xia
   type: vmess
-  server: 151.247.78.24
+  server: 151.247.78.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇸 西班牙 (Spain) 21 - xia
+  type: vmess
+  server: 93.177.115.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -172,25 +194,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇪🇸 西班牙 (Spain) 20 - xia
-  type: vless
-  server: 78.232.5.178
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ohe34b.qevdul.ir
-- name: 🇪🇸 西班牙 (Spain) 21 - xia
-  type: vless
-  server: 78.232.32.197
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ohe34b.qevdul.ir
+  servername: 93.177.115.96
 - name: 🇪🇸 西班牙 (Spain) 22 - xia
   type: vmess
   server: 93.177.115.33
@@ -202,46 +206,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 93.177.115.33
-- name: 🇪🇸 西班牙 (Spain) 23 - xia
-  type: vmess
-  server: 151.247.78.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.78.51
-- name: 🇪🇸 西班牙 (Spain) 24 - xia
-  type: vmess
-  server: 93.177.115.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 93.177.115.33
-- name: 🇪🇸 西班牙 (Spain) 25 - xia
-  type: vless
-  server: 78.232.4.117
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ohe34b.qevdul.ir
-- name: 🇪🇸 西班牙 (Spain) 26 - xia
-  type: vless
-  server: 78.232.2.237
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ohe34b.qevdul.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -269,10 +233,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 20 - xia
   - 🇪🇸 西班牙 (Spain) 21 - xia
   - 🇪🇸 西班牙 (Spain) 22 - xia
-  - 🇪🇸 西班牙 (Spain) 23 - xia
-  - 🇪🇸 西班牙 (Spain) 24 - xia
-  - 🇪🇸 西班牙 (Spain) 25 - xia
-  - 🇪🇸 西班牙 (Spain) 26 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -300,9 +260,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 20 - xia
   - 🇪🇸 西班牙 (Spain) 21 - xia
   - 🇪🇸 西班牙 (Spain) 22 - xia
-  - 🇪🇸 西班牙 (Spain) 23 - xia
-  - 🇪🇸 西班牙 (Spain) 24 - xia
-  - 🇪🇸 西班牙 (Spain) 25 - xia
-  - 🇪🇸 西班牙 (Spain) 26 - xia
 rules:
 - MATCH,PROXIES
