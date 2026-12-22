@@ -6,28 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇯 TJ 01 - xia",
-        "🇹🇯 TJ 02 - xia",
-        "🇹🇯 TJ 03 - xia",
-        "🇹🇯 TJ 04 - xia",
-        "🇹🇯 TJ 05 - xia",
-        "🇹🇯 TJ 06 - xia",
-        "🇹🇯 TJ 07 - xia",
-        "🇹🇯 TJ 08 - xia"
+        "🇹🇯 TJ 01 - xia"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇯 TJ 01 - xia",
-        "🇹🇯 TJ 02 - xia",
-        "🇹🇯 TJ 03 - xia",
-        "🇹🇯 TJ 04 - xia",
-        "🇹🇯 TJ 05 - xia",
-        "🇹🇯 TJ 06 - xia",
-        "🇹🇯 TJ 07 - xia",
-        "🇹🇯 TJ 08 - xia"
+        "🇹🇯 TJ 01 - xia"
       ],
       "url": "https://www.google.com/generate_204"
     },

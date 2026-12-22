@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 03 - xia
   type: vmess
   server: 147.136.86.8
@@ -32,14 +32,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 04 - xia
-  type: ss
-  server: 147.136.86.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇳🇵 NP 05 - xia
   type: vmess
   server: 147.136.86.8
@@ -61,71 +65,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 07 - xia
   type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 08 - xia
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 09 - xia
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 10 - xia
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 11 - xia
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 12 - xia
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 13 - xia
-  type: vmess
   server: 147.136.86.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -135,28 +77,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 14 - xia
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 15 - xia
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -169,14 +89,6 @@ proxy-groups:
   - 🇳🇵 NP 05 - xia
   - 🇳🇵 NP 06 - xia
   - 🇳🇵 NP 07 - xia
-  - 🇳🇵 NP 08 - xia
-  - 🇳🇵 NP 09 - xia
-  - 🇳🇵 NP 10 - xia
-  - 🇳🇵 NP 11 - xia
-  - 🇳🇵 NP 12 - xia
-  - 🇳🇵 NP 13 - xia
-  - 🇳🇵 NP 14 - xia
-  - 🇳🇵 NP 15 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -189,13 +101,5 @@ proxy-groups:
   - 🇳🇵 NP 05 - xia
   - 🇳🇵 NP 06 - xia
   - 🇳🇵 NP 07 - xia
-  - 🇳🇵 NP 08 - xia
-  - 🇳🇵 NP 09 - xia
-  - 🇳🇵 NP 10 - xia
-  - 🇳🇵 NP 11 - xia
-  - 🇳🇵 NP 12 - xia
-  - 🇳🇵 NP 13 - xia
-  - 🇳🇵 NP 14 - xia
-  - 🇳🇵 NP 15 - xia
 rules:
 - MATCH,PROXIES

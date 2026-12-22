@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇸 RS 01 - xia",
-        "🇷🇸 RS 02 - xia",
-        "🇷🇸 RS 03 - xia"
+        "🇷🇸 RS 01 - xia"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇸 RS 01 - xia",
-        "🇷🇸 RS 02 - xia",
-        "🇷🇸 RS 03 - xia"
+        "🇷🇸 RS 01 - xia"
       ],
       "url": "https://www.google.com/generate_204"
     },
