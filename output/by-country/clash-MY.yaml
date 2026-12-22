@@ -29,17 +29,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇾 MY 04 - xia
-  type: vmess
-  server: 152.233.3.33
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,7 +37,6 @@ proxy-groups:
   - 🇲🇾 MY 01 - xia
   - 🇲🇾 MY 02 - xia
   - 🇲🇾 MY 03 - xia
-  - 🇲🇾 MY 04 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -57,6 +45,5 @@ proxy-groups:
   - 🇲🇾 MY 01 - xia
   - 🇲🇾 MY 02 - xia
   - 🇲🇾 MY 03 - xia
-  - 🇲🇾 MY 04 - xia
 rules:
 - MATCH,PROXIES

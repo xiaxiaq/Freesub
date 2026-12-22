@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - xia
-  type: ss
-  server: 155.117.141.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 155.117.141.6
 - name: 🇮🇳 印度 (India) 02 - xia
   type: vmess
   server: 155.117.141.6
@@ -21,8 +25,20 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 03 - xia
+  type: vless
+  server: 178.212.35.198
+  port: 443
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 04 - xia
   type: vmess
   server: 155.117.141.17
   port: 1270
@@ -32,29 +48,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 04 - xia
-  type: vmess
-  server: 155.117.141.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 05 - xia
-  type: vmess
-  server: 155.117.141.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 155.117.141.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇮🇳 印度 (India) 06 - xia
   type: vmess
   server: 155.117.141.8
@@ -68,8 +69,8 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 07 - xia
   type: vmess
-  server: 155.117.141.8
-  port: 1270
+  server: 155.117.141.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -87,22 +88,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.141.6
+  servername: ''
 - name: 🇮🇳 印度 (India) 09 - xia
-  type: vless
-  server: 178.212.35.198
-  port: 443
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 10 - xia
   type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -111,32 +100,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇳 印度 (India) 10 - xia
+  type: ss
+  server: 155.117.141.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇳 印度 (India) 11 - xia
   type: vmess
-  server: 155.117.141.6
-  port: 11371
+  server: 155.117.141.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.141.6
+  servername: ''
 - name: 🇮🇳 印度 (India) 12 - xia
   type: vmess
-  server: 155.117.141.15
-  port: 11371
+  server: 155.117.141.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇮🇳 印度 (India) 13 - xia
   type: vmess
-  server: 155.117.141.6
-  port: 11371
+  server: 155.117.141.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -146,8 +142,8 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 14 - xia
   type: vmess
-  server: 155.117.141.15
-  port: 11371
+  server: 155.117.141.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -157,7 +153,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 15 - xia
   type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -165,7 +161,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 16 - xia
   type: vless
   server: 178.212.35.198
@@ -190,18 +186,28 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇳 印度 (India) 18 - xia
-  type: vless
-  server: in.smrtai.top
-  port: 443
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  servername: 155.117.141.6
 - name: 🇮🇳 印度 (India) 19 - xia
+  type: vmess
+  server: 155.117.141.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇳 印度 (India) 20 - xia
   type: vless
   server: 178.212.35.198
   port: 443
@@ -213,69 +219,18 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 20 - xia
-  type: vmess
-  server: 155.117.141.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇮🇳 印度 (India) 21 - xia
-  type: ss
-  server: 155.117.141.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 22 - xia
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 155.117.141.17
-- name: 🇮🇳 印度 (India) 23 - xia
-  type: vmess
-  server: 155.117.141.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 24 - xia
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 25 - xia
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 26 - xia
   type: vless
   server: in.smrtai.top
   port: 443
@@ -286,8 +241,8 @@ proxies:
   reality-opts:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 27 - xia
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 23 - xia
   type: vless
   server: 178.212.35.198
   port: 443
@@ -298,29 +253,7 @@ proxies:
   reality-opts:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 28 - xia
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇳 印度 (India) 29 - xia
-  type: vmess
-  server: 155.117.141.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -349,12 +282,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 21 - xia
   - 🇮🇳 印度 (India) 22 - xia
   - 🇮🇳 印度 (India) 23 - xia
-  - 🇮🇳 印度 (India) 24 - xia
-  - 🇮🇳 印度 (India) 25 - xia
-  - 🇮🇳 印度 (India) 26 - xia
-  - 🇮🇳 印度 (India) 27 - xia
-  - 🇮🇳 印度 (India) 28 - xia
-  - 🇮🇳 印度 (India) 29 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -383,11 +310,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 21 - xia
   - 🇮🇳 印度 (India) 22 - xia
   - 🇮🇳 印度 (India) 23 - xia
-  - 🇮🇳 印度 (India) 24 - xia
-  - 🇮🇳 印度 (India) 25 - xia
-  - 🇮🇳 印度 (India) 26 - xia
-  - 🇮🇳 印度 (India) 27 - xia
-  - 🇮🇳 印度 (India) 28 - xia
-  - 🇮🇳 印度 (India) 29 - xia
 rules:
 - MATCH,PROXIES

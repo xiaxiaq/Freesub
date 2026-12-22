@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - xia
   type: vmess
-  server: 84.75.165.17
-  port: 1270
+  server: 84.75.165.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 02 - xia
   type: vmess
-  server: 84.75.165.6
+  server: 84.75.165.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -34,61 +34,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇳🇴 NO 04 - xia
-  type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇳🇴 NO 05 - xia
-  type: vmess
-  server: 84.75.165.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇳🇴 NO 06 - xia
-  type: vmess
-  server: 82.40.51.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇴 NO 07 - xia
-  type: vmess
-  server: 84.75.165.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 84.75.165.6
-- name: 🇳🇴 NO 08 - xia
-  type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.40.51.15
-- name: 🇳🇴 NO 09 - xia
   type: vmess
   server: 84.75.165.24
   port: 11371
@@ -108,11 +53,6 @@ proxy-groups:
   - 🇳🇴 NO 02 - xia
   - 🇳🇴 NO 03 - xia
   - 🇳🇴 NO 04 - xia
-  - 🇳🇴 NO 05 - xia
-  - 🇳🇴 NO 06 - xia
-  - 🇳🇴 NO 07 - xia
-  - 🇳🇴 NO 08 - xia
-  - 🇳🇴 NO 09 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -122,10 +62,5 @@ proxy-groups:
   - 🇳🇴 NO 02 - xia
   - 🇳🇴 NO 03 - xia
   - 🇳🇴 NO 04 - xia
-  - 🇳🇴 NO 05 - xia
-  - 🇳🇴 NO 06 - xia
-  - 🇳🇴 NO 07 - xia
-  - 🇳🇴 NO 08 - xia
-  - 🇳🇴 NO 09 - xia
 rules:
 - MATCH,PROXIES
