@@ -5,26 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - xia
-  type: vmess
-  server: 82.110.60.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.26
-- name: 🇦🇹 AT 02 - xia
   type: ss
   server: 152.53.1.57
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-- name: 🇦🇹 AT 03 - xia
+- name: 🇦🇹 AT 02 - xia
   type: vmess
-  server: 82.110.60.26
+  server: 82.110.60.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 03 - xia
+  type: ss
+  server: 154.47.19.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 04 - xia
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 05 - xia
+  type: vmess
+  server: 31.77.117.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -32,8 +46,95 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.60.26
-- name: 🇦🇹 AT 04 - xia
+  servername: ''
+- name: 🇦🇹 AT 06 - xia
+  type: vmess
+  server: 82.110.60.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 07 - xia
+  type: vmess
+  server: 82.110.60.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 08 - xia
+  type: ss
+  server: 31.77.117.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 09 - xia
+  type: ss
+  server: 154.47.19.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 10 - xia
+  type: vmess
+  server: 82.110.60.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.89
+- name: 🇦🇹 AT 11 - xia
+  type: ss
+  server: 154.47.19.43
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 12 - xia
+  type: vmess
+  server: 82.110.60.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 13 - xia
+  type: vmess
+  server: 31.77.117.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 14 - xia
+  type: vmess
+  server: 82.110.60.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 15 - xia
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -44,13 +145,68 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇦🇹 AT 05 - xia
+- name: 🇦🇹 AT 16 - xia
   type: ss
-  server: 82.110.60.9
+  server: 154.47.19.38
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇹 AT 17 - xia
+  type: vmess
+  server: 154.47.19.226
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 18 - xia
+  type: vmess
+  server: 82.110.60.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 19 - xia
+  type: vmess
+  server: 95.177.87.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 20 - xia
+  type: vmess
+  server: 82.110.60.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 21 - xia
+  type: vmess
+  server: 31.77.117.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +217,22 @@ proxy-groups:
   - 🇦🇹 AT 03 - xia
   - 🇦🇹 AT 04 - xia
   - 🇦🇹 AT 05 - xia
+  - 🇦🇹 AT 06 - xia
+  - 🇦🇹 AT 07 - xia
+  - 🇦🇹 AT 08 - xia
+  - 🇦🇹 AT 09 - xia
+  - 🇦🇹 AT 10 - xia
+  - 🇦🇹 AT 11 - xia
+  - 🇦🇹 AT 12 - xia
+  - 🇦🇹 AT 13 - xia
+  - 🇦🇹 AT 14 - xia
+  - 🇦🇹 AT 15 - xia
+  - 🇦🇹 AT 16 - xia
+  - 🇦🇹 AT 17 - xia
+  - 🇦🇹 AT 18 - xia
+  - 🇦🇹 AT 19 - xia
+  - 🇦🇹 AT 20 - xia
+  - 🇦🇹 AT 21 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +243,21 @@ proxy-groups:
   - 🇦🇹 AT 03 - xia
   - 🇦🇹 AT 04 - xia
   - 🇦🇹 AT 05 - xia
+  - 🇦🇹 AT 06 - xia
+  - 🇦🇹 AT 07 - xia
+  - 🇦🇹 AT 08 - xia
+  - 🇦🇹 AT 09 - xia
+  - 🇦🇹 AT 10 - xia
+  - 🇦🇹 AT 11 - xia
+  - 🇦🇹 AT 12 - xia
+  - 🇦🇹 AT 13 - xia
+  - 🇦🇹 AT 14 - xia
+  - 🇦🇹 AT 15 - xia
+  - 🇦🇹 AT 16 - xia
+  - 🇦🇹 AT 17 - xia
+  - 🇦🇹 AT 18 - xia
+  - 🇦🇹 AT 19 - xia
+  - 🇦🇹 AT 20 - xia
+  - 🇦🇹 AT 21 - xia
 rules:
 - MATCH,PROXIES
