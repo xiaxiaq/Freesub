@@ -5,24 +5,49 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - xia
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 02 - xia
   type: vmess
-  server: 151.247.88.15
-  port: 11371
+  server: 138.199.55.230
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.15
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 02 - xia
+  type: vmess
+  server: 151.247.88.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇸🇪 SE 03 - xia
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 04 - xia
+  type: vless
+  server: aws20-a6b4.ir-learn.com
+  port: 443
+  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws20-a6b4.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
+    headers:
+      Host: aws20-a6b4.ir-learn.com
+- name: 🇸🇪 SE 05 - xia
   type: vmess
   server: 62.93.166.148
   port: 1270
@@ -33,21 +58,46 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 04 - xia
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 05 - xia
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇸🇪 SE 06 - xia
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 07 - xia
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 08 - xia
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 09 - xia
+  type: vless
+  server: 56.228.123.231
+  port: 443
+  uuid: ad3db5b6-8a0d-40f1-a5de-ccabc4673fec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws56-010d.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=kfakbac0oj2hswg6rnqde5rddvgkfpi2oc0nl8jln1lmb1g5yff3za28v0y1ht0c
+    headers:
+      Host: aws56-010d.ir-learn.com
+- name: 🇸🇪 SE 10 - xia
   type: vmess
   server: 62.93.166.180
   port: 11371
@@ -58,9 +108,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 07 - xia
+- name: 🇸🇪 SE 11 - xia
+  type: vless
+  server: 104.21.84.217
+  port: 443
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ws.holograms.media
+  network: ws
+  ws-opts:
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: ws.holograms.media
+- name: 🇸🇪 SE 12 - xia
   type: vmess
-  server: 151.247.88.6
+  server: 151.247.88.87
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,19 +132,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 08 - xia
-  type: vmess
-  server: 45.159.13.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 09 - xia
+- name: 🇸🇪 SE 13 - xia
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 14 - xia
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -91,49 +151,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 10 - xia
-  type: ss
-  server: 151.247.88.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 11 - xia
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 12 - xia
-  type: ss
-  server: 151.247.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 13 - xia
-  type: vmess
-  server: 151.247.88.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.15
-- name: 🇸🇪 SE 14 - xia
-  type: ss
-  server: 45.159.13.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇸🇪 SE 15 - xia
   type: vmess
   server: 138.199.55.236
@@ -146,12 +163,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 16 - xia
-  type: ss
-  server: 151.247.88.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 45.159.13.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇪 SE 17 - xia
   type: vmess
   server: 151.247.88.87
@@ -162,33 +183,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 18 - xia
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇸🇪 SE 18 - xia
+  type: ss
+  server: 46.246.98.155
+  port: 44013
+  cipher: chacha20-ietf-poly1305
+  password: C18xZzLLidINcA02DYVMgH
+  udp: true
 - name: 🇸🇪 SE 19 - xia
   type: vmess
-  server: 151.247.88.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 20 - xia
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
+  server: 151.247.88.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -196,39 +202,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇸🇪 SE 20 - xia
+  type: ss
+  server: 151.247.88.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇸🇪 SE 21 - xia
   type: vmess
-  server: 151.247.88.53
-  port: 1270
+  server: 151.247.88.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 151.247.88.15
 - name: 🇸🇪 SE 22 - xia
   type: vmess
-  server: 138.199.55.230
-  port: 1270
+  server: 151.247.88.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 151.247.88.15
 - name: 🇸🇪 SE 23 - xia
-  type: vmess
-  server: 151.247.88.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.247.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select

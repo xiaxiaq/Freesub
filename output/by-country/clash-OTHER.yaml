@@ -5,76 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xia
-  type: vless
-  server: 188.114.98.0
+  type: vmess
+  server: 104.26.0.1
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: tyxyws
+    path: /ws
     headers:
-      Host: jp3.yohototo.top
+      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 02 - xia
-  type: vless
-  server: 172.67.156.147
+  type: vmess
+  server: 172.67.187.145
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - xia
-  type: vmess
-  server: 104.21.7.133
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - xia
-  type: vmess
-  server: 104.16.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 05 - xia
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
+    path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
 proxy-groups:
@@ -84,9 +43,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - xia
   - 🌐 其他地区 (Other) 02 - xia
-  - 🌐 其他地区 (Other) 03 - xia
-  - 🌐 其他地区 (Other) 04 - xia
-  - 🌐 其他地区 (Other) 05 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,8 +50,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - xia
   - 🌐 其他地区 (Other) 02 - xia
-  - 🌐 其他地区 (Other) 03 - xia
-  - 🌐 其他地区 (Other) 04 - xia
-  - 🌐 其他地区 (Other) 05 - xia
 rules:
 - MATCH,PROXIES
