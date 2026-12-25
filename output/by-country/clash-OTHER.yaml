@@ -19,36 +19,8 @@ proxies:
     headers:
       Host: freenettunneling.sahanwickraramasinghe.tech
 - name: 🌐 其他地区 (Other) 02 - xia
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 03 - xia
-  type: vless
-  server: 172.66.40.229
-  port: 2096
-  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 04 - xia
   type: vmess
-  server: 188.114.97.6
+  server: 188.114.99.137
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -58,69 +30,107 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ws?ed
+    path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 03 - xia
+  type: vless
+  server: 104.18.45.170
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 04 - xia
+  type: vless
+  server: 172.67.161.104
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 05 - xia
   type: vless
-  server: 172.67.156.147
+  server: 104.16.230.132
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /AXiiovrXQp
     headers:
-      Host: jp3.yohototo.top
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 - name: 🌐 其他地区 (Other) 06 - xia
-  type: vmess
-  server: 104.19.250.20
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.18.47.36
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 07 - xia
   type: vless
-  server: 162.159.249.219
+  server: 104.21.89.251
   port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: shazam.wbciran.com
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /trn7TJz
+    path: /
     headers:
-      Host: shazam.wbciran.com
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 08 - xia
-  type: vmess
-  server: 104.18.19.2
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.25.245.106
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 09 - xia
+  type: vless
+  server: cloudflare.182682.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -134,6 +144,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - xia
   - 🌐 其他地区 (Other) 07 - xia
   - 🌐 其他地区 (Other) 08 - xia
+  - 🌐 其他地区 (Other) 09 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -147,5 +158,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - xia
   - 🌐 其他地区 (Other) 07 - xia
   - 🌐 其他地区 (Other) 08 - xia
+  - 🌐 其他地区 (Other) 09 - xia
 rules:
 - MATCH,PROXIES
