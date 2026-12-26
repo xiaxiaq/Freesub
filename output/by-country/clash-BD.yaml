@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇧🇩 BD 01 - xia
   type: vmess
+  server: 155.117.215.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 02 - xia
+  type: vmess
   server: 155.117.215.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇧🇩 BD 02 - xia
+- name: 🇧🇩 BD 03 - xia
   type: vmess
   server: 155.117.215.17
   port: 1270
@@ -25,8 +36,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 03 - xia
+  servername: 155.117.215.17
+- name: 🇧🇩 BD 04 - xia
   type: vmess
   server: 155.117.215.15
   port: 11371
@@ -37,17 +48,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇧🇩 BD 04 - xia
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇩 BD 05 - xia
   type: vmess
   server: 155.117.215.8
@@ -61,7 +61,7 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 06 - xia
   type: vmess
-  server: 155.117.215.8
+  server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,8 +72,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 07 - xia
   type: vmess
-  server: 155.117.215.17
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -83,7 +83,7 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 08 - xia
   type: vmess
-  server: 155.117.215.17
+  server: 155.117.215.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -91,22 +91,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.215.17
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 09 - xia
   type: vmess
   server: 155.117.215.17
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 10 - xia
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -128,7 +117,6 @@ proxy-groups:
   - 🇧🇩 BD 07 - xia
   - 🇧🇩 BD 08 - xia
   - 🇧🇩 BD 09 - xia
-  - 🇧🇩 BD 10 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -143,6 +131,5 @@ proxy-groups:
   - 🇧🇩 BD 07 - xia
   - 🇧🇩 BD 08 - xia
   - 🇧🇩 BD 09 - xia
-  - 🇧🇩 BD 10 - xia
 rules:
 - MATCH,PROXIES
