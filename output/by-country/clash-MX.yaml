@@ -14,15 +14,41 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.242.20.15
 - name: 🇲🇽 MX 02 - xia
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.242.20.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.26
 - name: 🇲🇽 MX 03 - xia
+  type: vmess
+  server: 151.242.20.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.26
+- name: 🇲🇽 MX 04 - xia
+  type: vmess
+  server: 151.242.20.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.26
+- name: 🇲🇽 MX 05 - xia
   type: vmess
   server: 151.242.20.33
   port: 11371
@@ -33,7 +59,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.33
-- name: 🇲🇽 MX 04 - xia
+- name: 🇲🇽 MX 06 - xia
   type: vmess
   server: 151.242.20.24
   port: 11371
@@ -44,7 +70,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.24
-- name: 🇲🇽 MX 05 - xia
+- name: 🇲🇽 MX 07 - xia
   type: vmess
   server: 151.242.20.26
   port: 1270
@@ -55,13 +81,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 06 - xia
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇽 MX 08 - xia
+  type: vmess
+  server: 151.242.20.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +103,8 @@ proxy-groups:
   - 🇲🇽 MX 04 - xia
   - 🇲🇽 MX 05 - xia
   - 🇲🇽 MX 06 - xia
+  - 🇲🇽 MX 07 - xia
+  - 🇲🇽 MX 08 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,5 +116,7 @@ proxy-groups:
   - 🇲🇽 MX 04 - xia
   - 🇲🇽 MX 05 - xia
   - 🇲🇽 MX 06 - xia
+  - 🇲🇽 MX 07 - xia
+  - 🇲🇽 MX 08 - xia
 rules:
 - MATCH,PROXIES
