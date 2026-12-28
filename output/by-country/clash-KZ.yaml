@@ -40,7 +40,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.125.8
+  servername: xmfhlpy.com
 - name: 🇰🇿 KZ 04 - xia
   type: ss
   server: 136.176.125.9
@@ -49,28 +49,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇰🇿 KZ 05 - xia
-  type: vmess
-  server: 136.176.125.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇰🇿 KZ 06 - xia
-  type: vmess
-  server: 136.176.125.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 136.176.125.8
-- name: 🇰🇿 KZ 07 - xia
   type: vmess
   server: 89.44.193.52
   port: 443
@@ -96,8 +74,6 @@ proxy-groups:
   - 🇰🇿 KZ 03 - xia
   - 🇰🇿 KZ 04 - xia
   - 🇰🇿 KZ 05 - xia
-  - 🇰🇿 KZ 06 - xia
-  - 🇰🇿 KZ 07 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -108,7 +84,5 @@ proxy-groups:
   - 🇰🇿 KZ 03 - xia
   - 🇰🇿 KZ 04 - xia
   - 🇰🇿 KZ 05 - xia
-  - 🇰🇿 KZ 06 - xia
-  - 🇰🇿 KZ 07 - xia
 rules:
 - MATCH,PROXIES
