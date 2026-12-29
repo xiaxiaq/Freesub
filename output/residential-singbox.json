@@ -6,20 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 LU 01 (家宽) - xia",
-        "🇯🇵 日本 (Japan) 02 (家宽) - xia",
+        "🇯🇵 日本 (Japan) 01 (家宽) - xia",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xia",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xia",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xia"
+        "🇺🇸 美国 (United States) 04 (家宽) - xia"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 LU 01 (家宽) - xia",
-        "🇯🇵 日本 (Japan) 02 (家宽) - xia",
+        "🇯🇵 日本 (Japan) 01 (家宽) - xia",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xia",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xia",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xia"
+        "🇺🇸 美国 (United States) 04 (家宽) - xia"
       ],
       "url": "https://www.google.com/generate_204"
     },
