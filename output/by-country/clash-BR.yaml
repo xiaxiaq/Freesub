@@ -6,28 +6,21 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - xia
   type: ss
-  server: 151.244.213.54
+  server: 151.244.213.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 02 - xia
-  type: vless
-  server: 43.174.195.1
-  port: 443
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kv.074167.xyz
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: kv.074167.xyz
-- name: 🇧🇷 BR 03 - xia
   type: ss
   server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 03 - xia
+  type: ss
+  server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -41,19 +34,26 @@ proxies:
   udp: true
 - name: 🇧🇷 BR 05 - xia
   type: ss
-  server: 151.244.213.36
+  server: 151.244.213.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 06 - xia
   type: ss
-  server: 151.244.213.9
+  server: 103.14.27.239
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 07 - xia
+  type: ss
+  server: 103.14.27.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 08 - xia
   type: vmess
   server: 103.88.232.55
   port: 1270
@@ -64,7 +64,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 08 - xia
+- name: 🇧🇷 BR 09 - xia
+  type: ss
+  server: 103.14.27.77
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 10 - xia
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -75,13 +82,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 09 - xia
-  type: ss
-  server: 103.14.27.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -96,6 +96,7 @@ proxy-groups:
   - 🇧🇷 BR 07 - xia
   - 🇧🇷 BR 08 - xia
   - 🇧🇷 BR 09 - xia
+  - 🇧🇷 BR 10 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,5 +111,6 @@ proxy-groups:
   - 🇧🇷 BR 07 - xia
   - 🇧🇷 BR 08 - xia
   - 🇧🇷 BR 09 - xia
+  - 🇧🇷 BR 10 - xia
 rules:
 - MATCH,PROXIES

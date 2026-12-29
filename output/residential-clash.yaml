@@ -34,28 +34,6 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xia
-  type: vless
-  server: 202.85.53.7
-  port: 48826
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560fp=chrome
-    headers:
-      Host: 202.85.53.7
-- name: 🇺🇸 美国 (United States) 04 (家宽) - xia
-  type: vless
-  server: 2.27.243.120
-  port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,8 +41,6 @@ proxy-groups:
   - AUTO
   - 🇯🇵 日本 (Japan) 01 (家宽) - xia
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xia
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xia
-  - 🇺🇸 美国 (United States) 04 (家宽) - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,7 +48,5 @@ proxy-groups:
   proxies:
   - 🇯🇵 日本 (Japan) 01 (家宽) - xia
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xia
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xia
-  - 🇺🇸 美国 (United States) 04 (家宽) - xia
 rules:
 - MATCH,PROXIES
