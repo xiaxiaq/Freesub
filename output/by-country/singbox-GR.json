@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 GR 01 - xia"
+        "🇬🇷 GR 01 - xia",
+        "🇬🇷 GR 02 - xia",
+        "🇬🇷 GR 03 - xia",
+        "🇬🇷 GR 04 - xia",
+        "🇬🇷 GR 05 - xia"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - xia"
+        "🇬🇷 GR 01 - xia",
+        "🇬🇷 GR 02 - xia",
+        "🇬🇷 GR 03 - xia",
+        "🇬🇷 GR 04 - xia",
+        "🇬🇷 GR 05 - xia"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -14,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 91.146.124.8
+  servername: None
 - name: 🇨🇿 CZ 02 - xia
   type: vless
-  server: 81.2.237.88
+  server: arubcheck2.footballfantasyforum.com
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -26,7 +26,7 @@ proxies:
   servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 03 - xia
   type: vless
-  server: 81.2.237.88
+  server: arubcheck2.footballfantasyforum.com
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -34,17 +34,19 @@ proxies:
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 04 - xia
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  type: vmess
+  server: 91.146.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
+  servername: ''
 - name: 🇨🇿 CZ 05 - xia
   type: vless
-  server: arubcheck2.footballfantasyforum.com
+  server: 81.2.237.88
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -52,6 +54,26 @@ proxies:
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 06 - xia
+  type: vmess
+  server: 91.146.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.146.124.8
+- name: 🇨🇿 CZ 07 - xia
+  type: vless
+  server: 81.2.237.88
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 08 - xia
   type: vless
   server: arubcheck2.footballfantasyforum.com
   port: 8443
@@ -60,7 +82,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 07 - xia
+- name: 🇨🇿 CZ 09 - xia
   type: ss
   server: 152.233.16.130
   port: 19999
@@ -79,6 +101,8 @@ proxy-groups:
   - 🇨🇿 CZ 05 - xia
   - 🇨🇿 CZ 06 - xia
   - 🇨🇿 CZ 07 - xia
+  - 🇨🇿 CZ 08 - xia
+  - 🇨🇿 CZ 09 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,5 +115,7 @@ proxy-groups:
   - 🇨🇿 CZ 05 - xia
   - 🇨🇿 CZ 06 - xia
   - 🇨🇿 CZ 07 - xia
+  - 🇨🇿 CZ 08 - xia
+  - 🇨🇿 CZ 09 - xia
 rules:
 - MATCH,PROXIES
