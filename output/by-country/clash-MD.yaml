@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇲🇩 MD 01 - xia
   type: vmess
-  server: 158.173.196.70
-  port: 11371
+  server: 158.173.196.72
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -23,13 +23,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇩 MD 03 - xia
-  type: ss
-  server: 158.173.196.82
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇩 MD 04 - xia
   type: vmess
   server: 158.173.196.72
   port: 1270
@@ -40,7 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇲🇩 MD 05 - xia
+- name: 🇲🇩 MD 04 - xia
   type: vmess
   server: 158.173.196.79
   port: 11371
@@ -51,10 +44,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇩 MD 06 - xia
+- name: 🇲🇩 MD 05 - xia
   type: vmess
-  server: 158.173.196.72
-  port: 1270
+  server: 158.173.196.70
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -62,6 +55,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇩 MD 06 - xia
+  type: ss
+  server: 158.173.196.82
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select

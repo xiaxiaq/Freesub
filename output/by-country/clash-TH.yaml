@@ -5,6 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - xia
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 02 - xia
+  type: vmess
+  server: 82.110.49.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.49.6
+- name: 🇹🇭 TH 03 - xia
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -17,7 +39,7 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 02 - xia
+- name: 🇹🇭 TH 04 - xia
   type: vless
   server: 119.59.98.52
   port: 443
@@ -28,8 +50,56 @@ proxies:
   reality-opts:
     public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇹🇭 TH 03 - xia
+  client-fingerprint: chrome
+- name: 🇹🇭 TH 05 - xia
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 06 - xia
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 07 - xia
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 08 - xia
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 09 - xia
   type: vmess
   server: 8.213.195.38
   port: 31674
@@ -44,40 +114,7 @@ proxies:
     path: /111
     headers:
       Host: None
-- name: 🇹🇭 TH 04 - xia
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 05 - xia
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 06 - xia
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇹🇭 TH 07 - xia
+- name: 🇹🇭 TH 10 - xia
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -90,40 +127,6 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 08 - xia
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 09 - xia
-  type: vmess
-  server: 82.110.49.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.49.6
-- name: 🇹🇭 TH 10 - xia
-  type: vless
-  server: 119.59.98.52
-  port: 443
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
 - name: 🇹🇭 TH 11 - xia
   type: vmess
   server: 82.110.49.17
@@ -139,6 +142,29 @@ proxies:
   type: vmess
   server: 82.110.49.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇹🇭 TH 13 - xia
+  type: vless
+  server: 119.59.98.52
+  port: 443
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇹🇭 TH 14 - xia
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -163,6 +189,8 @@ proxy-groups:
   - 🇹🇭 TH 10 - xia
   - 🇹🇭 TH 11 - xia
   - 🇹🇭 TH 12 - xia
+  - 🇹🇭 TH 13 - xia
+  - 🇹🇭 TH 14 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -180,5 +208,7 @@ proxy-groups:
   - 🇹🇭 TH 10 - xia
   - 🇹🇭 TH 11 - xia
   - 🇹🇭 TH 12 - xia
+  - 🇹🇭 TH 13 - xia
+  - 🇹🇭 TH 14 - xia
 rules:
 - MATCH,PROXIES

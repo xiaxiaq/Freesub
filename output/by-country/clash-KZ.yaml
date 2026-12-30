@@ -16,21 +16,19 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇿 KZ 02 - xia
-  type: vmess
-  server: 89.44.193.52
-  port: 443
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 38.107.234.57
+  port: 8443
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 3h-kazakhstan1.09vpn.com
   network: ws
   ws-opts:
-    path: /7788/secret
+    path: /vless/
     headers:
-      Host: ''
+      Host: 38.107.234.57
 proxy-groups:
 - name: PROXIES
   type: select
