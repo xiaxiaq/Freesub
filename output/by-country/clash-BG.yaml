@@ -17,15 +17,15 @@ proxies:
   servername: ''
 - name: 🇧🇬 BG 02 - xia
   type: vmess
-  server: 82.22.99.15
-  port: 11371
+  server: 82.22.99.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇧🇬 BG 03 - xia
   type: ss
   server: 82.22.99.9
@@ -46,28 +46,6 @@ proxies:
   servername: None
 - name: 🇧🇬 BG 05 - xia
   type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.22.99.15
-- name: 🇧🇬 BG 06 - xia
-  type: vmess
-  server: 82.22.99.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.22.99.17
-- name: 🇧🇬 BG 07 - xia
-  type: vmess
   server: 82.22.99.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -77,17 +55,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇬 BG 08 - xia
+- name: 🇧🇬 BG 06 - xia
   type: vmess
-  server: 82.22.99.17
-  port: 1270
+  server: 82.22.99.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -99,8 +77,6 @@ proxy-groups:
   - 🇧🇬 BG 04 - xia
   - 🇧🇬 BG 05 - xia
   - 🇧🇬 BG 06 - xia
-  - 🇧🇬 BG 07 - xia
-  - 🇧🇬 BG 08 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -112,7 +88,5 @@ proxy-groups:
   - 🇧🇬 BG 04 - xia
   - 🇧🇬 BG 05 - xia
   - 🇧🇬 BG 06 - xia
-  - 🇧🇬 BG 07 - xia
-  - 🇧🇬 BG 08 - xia
 rules:
 - MATCH,PROXIES
