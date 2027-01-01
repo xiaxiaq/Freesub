@@ -17,8 +17,8 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 02 - xia
   type: vmess
-  server: 151.244.213.24
-  port: 11371
+  server: 151.245.115.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,8 +28,8 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 03 - xia
   type: vmess
-  server: 151.245.115.8
-  port: 1270
+  server: 151.244.213.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,17 +61,6 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 06 - xia
   type: vmess
-  server: 151.244.213.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.17
-- name: 🇧🇷 BR 07 - xia
-  type: vmess
   server: 151.244.213.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -81,9 +70,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 08 - xia
+- name: 🇧🇷 BR 07 - xia
   type: vmess
-  server: 103.14.27.207
+  server: 151.244.213.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -91,8 +80,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 09 - xia
+  servername: 151.244.213.17
+- name: 🇧🇷 BR 08 - xia
   type: vmess
   server: 103.88.232.55
   port: 1270
@@ -103,6 +92,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇷 BR 09 - xia
+  type: vmess
+  server: 103.14.27.207
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇧🇷 BR 10 - xia
   type: ss
   server: 103.14.27.239
