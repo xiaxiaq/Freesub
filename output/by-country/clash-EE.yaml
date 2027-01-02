@@ -23,17 +23,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇪 EE 03 - xia
-  type: vmess
-  server: 158.173.197.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.197.6
-- name: 🇪🇪 EE 04 - xia
   type: vless
   server: 141.0.187.228
   port: 2083
@@ -47,17 +36,17 @@ proxies:
     path: /vless-ws
     headers:
       Host: 141.0.187.228
-- name: 🇪🇪 EE 05 - xia
+- name: 🇪🇪 EE 04 - xia
   type: vmess
-  server: 158.173.197.8
-  port: 1270
+  server: 158.173.197.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 158.173.197.6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,7 +56,6 @@ proxy-groups:
   - 🇪🇪 EE 02 - xia
   - 🇪🇪 EE 03 - xia
   - 🇪🇪 EE 04 - xia
-  - 🇪🇪 EE 05 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -77,6 +65,5 @@ proxy-groups:
   - 🇪🇪 EE 02 - xia
   - 🇪🇪 EE 03 - xia
   - 🇪🇪 EE 04 - xia
-  - 🇪🇪 EE 05 - xia
 rules:
 - MATCH,PROXIES

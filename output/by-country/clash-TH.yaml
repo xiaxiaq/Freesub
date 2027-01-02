@@ -17,7 +17,7 @@ proxies:
   servername: 82.110.49.6
 - name: 🇹🇭 TH 02 - xia
   type: vmess
-  server: 82.110.49.6
+  server: 82.110.49.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,8 +25,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇹🇭 TH 03 - xia
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 04 - xia
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -37,29 +48,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇭 TH 04 - xia
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇭 TH 05 - xia
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 06 - xia
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -80,7 +69,6 @@ proxy-groups:
   - 🇹🇭 TH 03 - xia
   - 🇹🇭 TH 04 - xia
   - 🇹🇭 TH 05 - xia
-  - 🇹🇭 TH 06 - xia
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,6 +79,5 @@ proxy-groups:
   - 🇹🇭 TH 03 - xia
   - 🇹🇭 TH 04 - xia
   - 🇹🇭 TH 05 - xia
-  - 🇹🇭 TH 06 - xia
 rules:
 - MATCH,PROXIES
